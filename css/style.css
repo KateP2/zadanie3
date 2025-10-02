@@ -1,0 +1,83 @@
+@font-face {
+    font-family: airport;
+    src: url(../font/Airport.ttf);
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e0eafc, #cfdef3); /* градиент */
+    color: #333;
+}
+
+/* Шапка */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, #6a11cb, #2575fc); /* градиент */
+    padding: 10px 20px;
+    color: white;
+}
+
+.header-text div {
+    font-family: airport;
+    font-size: 1.8rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5); /* тень текста */
+    transform: rotate(-2deg); /* поворот текста */
+}
+
+.header-logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; /* скругленные углы */
+    opacity: 0.9; /* прозрачность */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3); /* тень элемента */
+}
+
+/* Основная часть */
+.line {
+    display: flex;
+    margin: 20px;
+}
+
+/* Навигация */
+.line-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.line-nav ul li {
+    background: rgba(100, 149, 237, 0.8); /* прозрачность */
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 5px; /* скругленные углы */
+    text-align: center;
+    color: white;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.2); /* тень элемента */
+}
+
+/* Контент */
+.line-content {
+    flex: 1;
+    margin-left: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px; /* скругленные углы */
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1); /* тень элемента */
+}
+
+.line-content h2 {
+    color: #2575fc;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2); /* тень текста */
+}
+
+/* Футер */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #333;
+    color: white;
+    font-size: 0.9rem;
+}
